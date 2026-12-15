@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A162E"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="640" fill="url(#bg)"/>
+  <circle cx="240" cy="160" r="210" fill="#F59E0B" fill-opacity="0.16"/>
+  <circle cx="760" cy="500" r="230" fill="#3B82F6" fill-opacity="0.24"/>
+  <!-- Design Canvas Board -->
+  <rect x="112" y="88" width="540" height="464" rx="24" fill="#F8FAFC"/>
+  <rect x="148" y="128" width="210" height="210" rx="20" fill="#1D4ED8"/>
+  <circle cx="253" cy="233" r="64" stroke="#FFFFFF" stroke-width="8"/>
+  <circle cx="253" cy="233" r="24" fill="#F59E0B"/>
+  <!-- Golden Ratio Guides -->
+  <line x1="148" y1="233" x2="358" y2="233" stroke="#93C5FD" stroke-dasharray="4 4"/>
+  <line x1="253" y1="128" x2="253" y2="338" stroke="#93C5FD" stroke-dasharray="4 4"/>
+  <!-- Typography & Layout Grid -->
+  <rect x="386" y="132" width="226" height="26" rx="8" fill="#0F172A"/>
+  <rect x="386" y="174" width="178" height="14" rx="7" fill="#64748B" fill-opacity="0.45"/>
+  <rect x="386" y="202" width="208" height="14" rx="7" fill="#64748B" fill-opacity="0.3"/>
+  <rect x="386" y="242" width="104" height="96" rx="16" fill="#E0E7FF" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="506" y="242" width="106" height="96" rx="16" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <!-- Bezier Vector Curve Box -->
+  <rect x="148" y="366" width="464" height="146" rx="18" fill="#0F172A"/>
+  <path d="M188 468 C 260 390, 340 490, 420 420 C 480 370, 535 450, 574 406" stroke="#60A5FA" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="188" cy="468" r="7" fill="#FBBF24"/>
+  <circle cx="420" cy="420" r="7" fill="#FFFFFF"/>
+  <circle cx="574" cy="406" r="7" fill="#FBBF24"/>
+  <!-- Floating Swatch Deck -->
+  <rect x="688" y="130" width="164" height="380" rx="22" fill="#0D1F45" stroke="#60A5FA" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="712" y="156" width="116" height="68" rx="12" fill="#1D4ED8"/>
+  <rect x="712" y="240" width="116" height="68" rx="12" fill="#0F172A" stroke="#334155"/>
+  <rect x="712" y="324" width="116" height="68" rx="12" fill="#F59E0B"/>
+  <rect x="712" y="408" width="116" height="68" rx="12" fill="#F8FAFC"/>
+</svg>
